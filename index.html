@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quote Generator — Revnik9z</title>
+<style>body{margin:0;font-family:system-ui,Arial,sans-serif;background:#0d1117;color:#e6edf3;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}main{max-width:640px;width:100%}h1{margin-bottom:4px}.sub{color:#9da7b3}#card{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:32px 24px;margin:24px 0}#quote{font-size:24px;line-height:1.6;font-style:italic}#author{color:#9da7b3;margin-top:16px;font-size:17px}button{background:#238636;color:#fff;border:0;border-radius:8px;padding:12px 24px;font-size:16px;margin:6px;cursor:pointer}button.secondary{background:#21262d;color:#e6edf3}a{color:#58a6ff;text-decoration:none}footer{margin-top:32px;color:#9da7b3;font-size:14px}</style>
+</head><body><main>
+<h1>💬 Quote Generator</h1><p class="sub">Frases inspiradoras para o seu dia.</p>
+<div id="card"><div id="quote"></div><div id="author"></div></div>
+<div><button onclick="newQuote()">Nova frase</button><button class="secondary" onclick="copyQuote()">Copiar</button></div>
+</main><footer><a href="https://github.com/Revnik9z">Revnik9z</a></footer>
+<script>
+const quotes=[
+['A única maneira de fazer um ótimo trabalho é amar o que você faz.','Steve Jobs'],
+['O sucesso é a soma de pequenos esforços repetidos dia após dia.','Robert Collier'],
+['Não espere por oportunidades, crie-as.','George Bernard Shaw'],
+['A melhor maneira de prever o futuro é criá-lo.','Abraham Lincoln'],
+['Acredite que você pode e você já está no meio do caminho.','Theodore Roosevelt'],
+['Tudo o que você sempre quis está do outro lado do medo.','George Addair'],
+['O fracasso é apenas a oportunidade de começar de novo, com mais inteligência.','Henry Ford'],
+['Não é o mais forte que sobrevive, nem o mais inteligente, mas o que melhor se adapta às mudanças.','Charles Darwin'],
+['A persistência é o caminho do êxito.','Charles Chaplin'],
+['Se você pode sonhar, você pode realizar.','Walt Disney'],
+['A vida é 10% o que acontece com você e 90% como você reage a isso.','Charles R. Swindoll'],
+['O único limite para a nossa realização de amanhã são as nossas dúvidas de hoje.','Franklin D. Roosevelt'],
+['Faça o que você pode, com o que você tem, onde você está.','Theodore Roosevelt'],
+['A jornada de mil milhas começa com um único passo.','Lao Tsé'],
+['Não tenha medo de desistir do bom para perseguir o ótimo.','John D. Rockefeller'],
+['O conhecimento é poder.','Francis Bacon'],
+['A imaginação é mais importante que o conhecimento.','Albert Einstein'],
+['Você perde 100% dos chutes que não dá.','Wayne Gretzky']
+];
+let last=-1;
+function newQuote(){
+ let i;do{i=Math.floor(Math.random()*quotes.length)}while(i===last&&quotes.length>1);last=i;
+ document.getElementById('quote').textContent='“'+quotes[i][0]+'”';
+ document.getElementById('author').textContent='— '+quotes[i][1];
+}
+async function copyQuote(){
+ const t=document.getElementById('quote').textContent+' '+document.getElementById('author').textContent;
+ try{await navigator.clipboard.writeText(t);alert('Frase copiada! ✅')}catch(e){alert(t)}
+}
+newQuote();
+</script></body></html>
