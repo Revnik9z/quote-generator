@@ -7,17 +7,17 @@
 <meta name="description" content="A beautiful quote generator with real quotes from Steve Jobs, Einstein, Walt Disney, Maya Angelou and more. Browse by category, save favorites, copy and share.">
 <style>
   :root {
-    --bg: #0b0b12;
+    --bg: #0d1117;
     --bg-soft: #12121c;
     --card: #171725;
     --card-hover: #1c1c2e;
     --border: rgba(255, 255, 255, 0.08);
     --text: #f4f4f8;
     --muted: #9a9ab0;
-    --accent: #8b5cf6;
-    --accent-light: #a78bfa;
-    --accent-dark: #7c3aed;
-    --accent-soft: rgba(139, 92, 246, 0.14);
+    --accent: #ffffff;
+    --accent-light: #e5e7eb;
+    --accent-dark: #d1d5db;
+    --accent-soft: rgba(255,255,255, 0.14);
     --danger: #f43f5e;
     --radius: 18px;
     --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
@@ -33,7 +33,7 @@
     min-height: 100vh;
     line-height: 1.6;
     background-image:
-      radial-gradient(600px 300px at 15% -5%, rgba(139, 92, 246, 0.22), transparent 60%),
+      radial-gradient(600px 300px at 15% -5%, rgba(255,255,255, 0.22), transparent 60%),
       radial-gradient(500px 260px at 90% 0%, rgba(124, 58, 237, 0.16), transparent 60%);
     background-attachment: fixed;
   }
@@ -55,7 +55,7 @@
     text-transform: uppercase;
     color: var(--accent-light);
     background: var(--accent-soft);
-    border: 1px solid rgba(139, 92, 246, 0.35);
+    border: 1px solid rgba(255,255,255, 0.35);
     padding: 6px 14px;
     border-radius: 999px;
     margin-bottom: 18px;
@@ -92,12 +92,12 @@
     cursor: pointer;
     transition: all 0.2s ease;
   }
-  .tab:hover { color: var(--text); border-color: rgba(139, 92, 246, 0.5); }
+  .tab:hover { color: var(--text); border-color: rgba(255,255,255, 0.5); }
   .tab.active {
-    color: #fff;
+    color: #000;
     background: linear-gradient(135deg, var(--accent), var(--accent-dark));
     border-color: transparent;
-    box-shadow: 0 4px 16px rgba(139, 92, 246, 0.45);
+    box-shadow: 0 4px 16px rgba(255,255,255, 0.45);
   }
   .tab .count {
     opacity: 0.75;
@@ -124,7 +124,7 @@
     height: 3px;
     background: linear-gradient(90deg, var(--accent), #ec4899, var(--accent-light));
   }
-  .quote-card:hover { border-color: rgba(139, 92, 246, 0.35); }
+  .quote-card:hover { border-color: rgba(255,255,255, 0.35); }
   .quote-mark {
     font-size: 64px;
     line-height: 0.6;
@@ -162,7 +162,7 @@
     text-transform: uppercase;
     color: var(--accent-light);
     background: var(--accent-soft);
-    border: 1px solid rgba(139, 92, 246, 0.3);
+    border: 1px solid rgba(255,255,255, 0.3);
     padding: 4px 12px;
     border-radius: 999px;
   }
@@ -192,17 +192,17 @@
     flex: 1;
     min-width: 180px;
     justify-content: center;
-    color: #fff;
+    color: #000;
     background: linear-gradient(135deg, var(--accent), var(--accent-dark));
-    box-shadow: 0 6px 20px rgba(139, 92, 246, 0.4);
+    box-shadow: 0 6px 20px rgba(255,255,255, 0.4);
   }
-  .btn-primary:hover { box-shadow: 0 8px 26px rgba(139, 92, 246, 0.55); transform: translateY(-1px); }
+  .btn-primary:hover { box-shadow: 0 8px 26px rgba(255,255,255, 0.55); transform: translateY(-1px); }
   .btn-ghost {
     color: var(--text);
     background: var(--bg-soft);
     border: 1px solid var(--border);
   }
-  .btn-ghost:hover { border-color: rgba(139, 92, 246, 0.5); background: var(--card-hover); }
+  .btn-ghost:hover { border-color: rgba(255,255,255, 0.5); background: var(--card-hover); }
   .btn-ghost.favorited {
     color: #fda4af;
     border-color: rgba(244, 63, 94, 0.5);
@@ -239,7 +239,7 @@
     align-items: flex-start;
     transition: border-color 0.2s ease, background 0.2s ease;
   }
-  .fav-item:hover { border-color: rgba(139, 92, 246, 0.35); background: var(--card-hover); }
+  .fav-item:hover { border-color: rgba(255,255,255, 0.35); background: var(--card-hover); }
   .fav-item .fav-body { flex: 1; min-width: 0; }
   .fav-item blockquote { font-size: 15.5px; font-weight: 500; line-height: 1.55; }
   .fav-item cite {
@@ -274,7 +274,7 @@
     transform: translateX(-50%) translateY(20px);
     background: #1e1e2e;
     color: var(--text);
-    border: 1px solid rgba(139, 92, 246, 0.45);
+    border: 1px solid rgba(255,255,255, 0.45);
     box-shadow: var(--shadow);
     border-radius: 999px;
     padding: 12px 22px;
@@ -302,8 +302,32 @@
     .quote-meta { flex-direction: column; align-items: flex-start; }
   }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif!important}
+h1,h2,h3,h4,button,.btn{font-family:'Poppins','Inter',system-ui,sans-serif!important}
+.hero-img{width:100%;max-width:640px;height:180px;object-fit:cover;border-radius:16px;display:block;margin:24px auto 0;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+</style>
+
+<style>
+.brand-bar{display:flex;align-items:center;justify-content:space-between;max-width:760px;margin:0 auto;padding:18px 20px 0;font-family:'Poppins','Inter',system-ui,sans-serif}
+.brand-bar .brand-wordmark{font-weight:800;font-size:1rem;color:#f1f1f8;text-decoration:none;letter-spacing:-.01em}
+.brand-bar .brand-wordmark:hover{color:#e5e7eb}
+.brand-links a{color:#9a9ab0;text-decoration:none;font-size:.88rem;font-weight:600;margin-left:16px}
+.brand-links a:hover{color:#e5e7eb}
+.brand-footer{text-align:center;padding:28px 16px 32px;color:#9a9ab0;font-size:.88rem;line-height:1.7}
+.brand-footer a{color:#e5e7eb;text-decoration:none;font-weight:600}
+.brand-footer a:hover{text-decoration:underline}
+.brand-footer strong{display:block;color:#f1f1f8;font-family:'Poppins','Inter',system-ui,sans-serif;font-size:.95rem;margin-bottom:4px}
+</style>
 </head>
 <body>
+<div class="brand-bar"><a class="brand-wordmark" href="https://revnik9z.github.io/">Diones &middot; Revnik9z</a><span class="brand-links"><a href="https://github.com/Revnik9z">GitHub</a><a href="https://instagram.com/diones._santos">Instagram</a></span></div>
+
+<img class="hero-img" src="hero.jpg" alt="Sunrise over mountains">
 <div class="container">
 
   <header>
@@ -343,9 +367,7 @@
     <div class="fav-list" id="favList"></div>
   </section>
 
-  <footer>
-    Made with ♥ by <a href="https://github.com/Revnik9z" target="_blank" rel="noopener">Diones · Revnik9z</a>
-  </footer>
+  <footer class="brand-footer"><strong>Diones &middot; Revnik9z &middot; Brazil</strong><a href="https://github.com/Revnik9z">GitHub</a> &middot; <a href="https://instagram.com/diones._santos">Instagram</a></footer>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
