@@ -1,11 +1,35 @@
-# Quote Generator
+# 💬 Quote Generator
 
-A random inspirational quote generator, with a new quote on every click.
+A beautiful, fast quote generator with real quotes from great minds — Steve Jobs, Albert Einstein, Walt Disney, Maya Angelou, Theodore Roosevelt and more. Browse by category, save your favorites, and share inspiration in one click.
 
-## How to use
+🔗 **Live demo:** https://revnik9z.github.io/quote-generator/
 
-Open `index.html` in your browser, or enable GitHub Pages on this repository to use it online.
+## ✨ Features
 
-## Author
+- **25 real quotes with authors** — hand-picked, well-known quotes from Steve Jobs, Einstein, Walt Disney, Maya Angelou, Churchill, Mandela and others
+- **Categories** — Motivation, Success and Life, with a quote count on every tab
+- **Favorites** — tap the heart to save a quote; favorites persist in `localStorage` and are listed in their own section
+- **Copy button** — copies the quote and author to the clipboard
+- **Share** — uses the native Web Share API when available, with a clipboard fallback
+- **No repeats** — the generator never shows the same quote twice in a row
+- **Keyboard friendly** — press `Space` for a new quote
+- **Polished dark UI** — gradient header, soft shadows, violet accent, fully responsive
 
-Diones · Revnik9z — https://github.com/Revnik9z
+## 🚀 How to use
+
+1. Open the [live demo](https://revnik9z.github.io/quote-generator/) — or open `index.html` in any browser.
+2. Pick a category (All, Motivation, Success or Life).
+3. Click **New Quote** for fresh inspiration.
+4. Tap **Favorite** to save a quote, **Copy** to copy it, or **Share** to send it to a friend.
+5. Your favorites are saved in your browser and will still be there next time.
+
+## 🛠 Tech stack
+
+- HTML
+- CSS
+- JavaScript
+- No frameworks, no dependencies, no build step — a single self-contained file
+
+## 👤 Author
+
+**Diones · Revnik9z** — https://github.com/Revnik9z
